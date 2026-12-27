@@ -2,9 +2,12 @@
 
 | Bitstream | Passes Simple Test | Passes Comprehensive Test | Extensively Tested |
 | --- | --- | --- | --- |
-| `XCU200/XCU200_C1_RDIMM_ANYRANK_x4.bit` | Unknown | Unknown | Unknown |
-| `XCU200/XCU200_C1_UDIMM_ANYRANK_x8.bit` | ✓ | ✓ | Unknown |
+| `XCU200/XCU200_C3_RDIMM_ANYRANK_x4.bit` | Unknown | Unknown | Unknown |
+| `XCU200/XCU200_C3_UDIMM_ANYRANK_x8.bit` | ✓ | ✓ | Unknown |
 | `XCU200/XCU200_C1_UDIMM_C3_UDIMM_ANYRANK_x8.bit` | ✓ | ✓ | Unknown |
+| `XCU250/XCU250_C3_RDIMM_ANYRANK_x4.bit` | Unknown | Unknown | Unknown |
+| `XCU250/XCU250_C3_UDIMM_ANYRANK_x8.bit` | ✓ | ✓ | Unknown |
+| `XCU250/XCU250_C1_UDIMM_C3_UDIMM_ANYRANK_x8.bit` | ✓ | ✓ | Unknown |
 | `XCU50/XCU50_HBM2.bit` | Unknown | Unknown | Unknown |
 | `XCU55/XCU55_HBM2.bit` | ✓ | ✓ | Unknown |
 
